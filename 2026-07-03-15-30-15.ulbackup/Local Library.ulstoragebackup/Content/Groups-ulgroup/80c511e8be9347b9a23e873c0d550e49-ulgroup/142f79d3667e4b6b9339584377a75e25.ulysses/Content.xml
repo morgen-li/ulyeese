@@ -1,0 +1,53 @@
+<sheet version="13" app_version="40" known_version="14">
+<markup version="3" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="table" pattern="(tbl)"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="math" pattern="$$"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p><tags><tag kind="heading1"># </tag></tags>你好啊，朋友！</p>
+<p></p>
+<p>很高兴见到你，我们知道你只想写作，但请给我们一点时间。Ulysses 看似一个简单的文本编辑器，但它的作用远不止此…而且有些功能可能会和你所想的有所不同。</p>
+<p></p>
+<p>所以，在开始写作之前，我们建议你先花点时间读读我们写的东西。</p>
+<p></p>
+<p>在<element kind="strong" startTag="**" endTag="**"><element kind="link"><attribute identifier="sheetRef">07cd5d3e61e94b0ca914f00df26abd37.ulysses</attribute><attribute identifier="anchorRef">9e16f82d67914405858933fafa41bfaf</attribute>你需要了解这点</element></element>一文中，我们说明了你需要理解的唯一一个概念。这并没有那么复杂，我们相信你很快就能掌握。</p>
+<p></p>
+<p>在<element kind="strong" startTag="**" endTag="**"><element kind="link"><attribute identifier="sheetRef">22deba91cddd424c80ba376f8a6461fa.ulysses</attribute><attribute identifier="anchorRef">9ec6beff8cd5481f90c5870d9d565a7b</attribute>混乱与无序</element></element>一文中，我们会告诉你在 Ulysses 中整理内容的方法。这也不是难事，但如果一切只看表面，就有可能只见树木，不见森林。</p>
+<p></p>
+<p>在<element kind="strong" startTag="**" endTag="**"><element kind="link"><attribute identifier="sheetRef">9afcfc172974442d8e02a1382b3741d4.ulysses</attribute><attribute identifier="anchorRef">3dc8da767c3d4d51943e1d22784ce78a</attribute>妈妈，什么是专注呀？</element></element>一文中，我们做了一个总结。而且，啊…你看看就知道了。</p>
+<p></p>
+<p>玩得开心！</p>
+<p>Ulysses 的幕后团队</p>
+<p></p></string>
+</sheet>

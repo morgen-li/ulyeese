@@ -1,0 +1,77 @@
+<sheet version="13" app_version="40" known_version="14">
+<markup version="3" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="table" pattern="(tbl)"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="math" pattern="$$"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p anchor="9ec6beff8cd5481f90c5870d9d565a7b"><tags><tag kind="heading2">## </tag></tags>混乱与无序</p>
+<p></p>
+<p>如果你在写一本书，或者长文本，你可能不会从第一页第一行开始，然后一行接着一行写，直到<element kind="strong" startTag="**" endTag="**">结束</element>。相反，你有可能会从一个随意的点开始，然后这里写一点，那里写一点。这不是一个线性的过程，其本质是混乱的。</p>
+<p></p>
+<p>从几个层面来讲确实如此：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>在文本层面，你有可能在写高潮部分前就写好了结局。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>在结构层面，你可能在写了第三章之后就直接写第六章；或者把它变成第二章；又或者把它全删了，最后又把它改为第十章。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>而最明显的莫过于在背景材料这一层面，例如调查、构思过程、批注以及所有其他你写下来却<element kind="emph" startTag="_" endTag="_">不会</element>出现在最后成书的内容。</p>
+<p></p>
+<p>Ulysses 最适用于这些场景。实际上，“Ulysses”这一名称源自史上最复杂、最错综的故事之一——《尤利西斯》，而此书是对有史以来最具想象力、叙事最繁杂的旅行见闻录的现代解读。因此，我们理解你，也会认真对待。</p>
+<p></p>
+<p anchor="0454130c79624c82abbf67c685506310"><tags><tag kind="heading3">### </tag></tags>关于“文稿”</p>
+<p>你写的所有东西，每段文字、每个想法、笔记和注释，都会放在“文稿”中。从表面看，文稿只是普通的文本文件，而且在极大程度上你也可以这么看待它。你可以创建一个文稿，写下文字并编辑、收尾，就好了。但文稿的作用远不止此。</p>
+<p></p>
+<p>首先，每个文稿都有其他层，在那里你可以附加笔记、图像和关键词。你可以把它想象成夹在纸上的参考材料，例如便利贴、照片、在背面随手写下的内容，等等。</p>
+<p></p>
+<p>第二，文稿的功能在于能够被随意打乱、移动以及搁置一旁，就如同一沓纸中的某一张纸那样。尽管文稿<element kind="emph" startTag="_" endTag="_">能够</element>承载一整块长文本，然而我们设计的初衷是将其作为碎片来使用，即如同整体中的小部分，而后组合成完整的内容。</p>
+<p></p>
+<p anchor="51d50db4afac466ab855ec162373cd11"><tags><tag kind="heading3">### </tag></tags>关于“组”</p>
+<p>所有文稿存放在“组”中。“组”和文件夹很像，但有两点不同：一是组没有固定的排列顺序，所以你可以按照自己喜欢的方式排列文稿；二是组总是会显示其<element kind="emph" startTag="_" endTag="_">所有</element>内容，即使是嵌套组的内容也如此。</p>
+<p></p>
+<p>这让你能够以高效的方式梳理内容，也能助你迅速且精准地跳转至文章的任意结构层级。例如，如果你正在写一本书，你可以</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>创建一个叫做<element kind="emph" startTag="_" endTag="_">章节</element>的组</p>
+<p><tags><tag>	</tag><tag kind="unorderedList">- </tag></tags>创建多个嵌套组</p>
+<p><tags><tag>	</tag><tag kind="unorderedList">- </tag></tags>每个嵌套组对应一个章节</p>
+<p><tags><tag>	</tag><tag kind="unorderedList">- </tag></tags>每个嵌套组中包含几个文稿</p>
+<p><tags><tag>	</tag><tag kind="unorderedList">- </tag></tags>这些文稿是章节的组成部分</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>选择“章节”组，从而</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>查看整本书，或者</p>
+<p><tags><tag>	</tag><tag kind="unorderedList">- </tag></tags>选择某个嵌套组，</p>
+<p><tags><tag>	</tag><tag kind="unorderedList">- </tag></tags>只访问某个章节，或</p>
+<p><tags><tag>	</tag><tag>	</tag><tag kind="unorderedList">- </tag></tags>某个场景。</p>
+<p></p>
+<p>当然，如果你写作量较少，或本身创作的就是短篇文本，那么上述内容或许和你没有直接关联。然而，随着你写作量的增加，以及所撰写文字与项目篇幅的延长，你将会越发认可这一方法。其优势在于，它能够帮助你快速定位到具体位置或返回上一层级，支持在更宏观或更微观层面进行浏览，实现局部内容聚焦，以及整体概览。</p>
+<p></p>
+<p>我们保证，你会喜欢的。</p>
+<p></p></string>
+</sheet>

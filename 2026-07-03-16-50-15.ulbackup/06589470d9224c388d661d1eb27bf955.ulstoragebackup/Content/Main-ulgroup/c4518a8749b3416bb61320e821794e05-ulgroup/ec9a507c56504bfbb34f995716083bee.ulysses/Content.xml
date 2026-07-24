@@ -1,0 +1,51 @@
+<sheet version="1" app_version="40" known_version="14">
+<markup version="1" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p><tags><tag kind="heading1"># </tag></tags>2026年7月4日</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>经文</p>
+<p>【提后1:6】为此我提醒你，使你将　神藉我按手所给你的恩赐，再如火挑旺起来。</p>
+<p>【提后1:7】因为　神赐给我们不是胆怯的心，乃是刚强、仁爱、谨守的心。</p>
+<p>【提后1:8】你不要以给我们的主作见证为耻，也不要以我这为主被囚的为耻。总要按　神的能力，与我为福音同受苦难。</p>
+<p>【提后1:9】　神救了我们，以圣召召我们，不是按我们的行为，乃是按他的旨意和恩典。这恩典是万古之先在基督耶稣里赐给我们的。</p>
+<p>【提后1:10】但如今藉着我们救主基督耶稣的显现才表明出来了。他已经把死废去，藉着福音，将不能坏的生命彰显出来。</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>分享</p>
+<p>这里保罗提醒提摩太，其已有的恩赐要如火样的再次挑旺起来，而不要让恩赐的火熄灭，而我们知道每位神的儿女都是神的恩赐，只不过我们可能不是如提摩太样是被保罗按手所得的，而在经文</p>
+<p>【林前12:4】恩赐原有分别，圣灵却是一位；</p>
+<p>【林前12:11】这一切都是这位圣灵所运行，随己意分给各人的。</p>
+<p>所以我们需要善用也要尽用我们的恩赐，而不是让恩赐荒废或者搁置，这也是保罗提醒提摩太的，</p>
+</string>
+</sheet>

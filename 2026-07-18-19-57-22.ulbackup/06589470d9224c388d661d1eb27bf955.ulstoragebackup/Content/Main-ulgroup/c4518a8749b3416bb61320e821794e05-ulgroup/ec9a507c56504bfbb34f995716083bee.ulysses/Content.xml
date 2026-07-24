@@ -1,0 +1,64 @@
+<sheet version="1" app_version="40" known_version="14">
+<markup version="1" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p><tags><tag kind="heading1"># </tag></tags>2026年7月4日</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>经文</p>
+<p>【提后1:6】为此我提醒你，使你将　神藉我按手所给你的恩赐，再如火挑旺起来。</p>
+<p>【提后1:7】因为　神赐给我们不是胆怯的心，乃是刚强、仁爱、谨守的心。</p>
+<p>【提后1:8】你不要以给我们的主作见证为耻，也不要以我这为主被囚的为耻。总要按　神的能力，与我为福音同受苦难。</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>分享</p>
+<p><tags><tag kind="heading3">### </tag></tags>第一点：如火挑旺</p>
+<p>这里保罗提醒提摩太，其已有的恩赐要如火样的再次挑旺起来，而不要让恩赐的火熄灭，而我们知道每位神的儿女都是神的恩赐，只不过我们可能不是如提摩太样是被保罗按手所得的，而在经文</p>
+<p><tags><tag kind="blockquote">&gt; </tag></tags>【林前12:4】恩赐原有分别，圣灵却是一位；</p>
+<p><tags><tag kind="blockquote">&gt; </tag></tags>【林前12:11】这一切都是这位圣灵所运行，随己意分给各人的。</p>
+<p>所以我们需要善用也要尽用我们的恩赐，而不是让恩赐荒废或者搁置，这也是保罗提醒提摩太的。如“火”样，火有什么特点，是热烈、积极，也就意味我们在恩赐的使用样要主动、积极，也就如保罗之前所说的，</p>
+<p><tags><tag kind="blockquote">&gt; </tag></tags>【腓3:12】这不是说我已经得着了，已经完全了，我乃是竭力追求，或者可以得着基督耶稣所以得着我的（“所以得着我的”或作“所要我得的”）。</p>
+<p>“竭力追求，或者可以得着基督耶稣所要我得的”，所以我自己也时刻提醒我自己在服侍上要竭力而不懈怠，要积极而不懒惰。</p>
+<p><tags><tag kind="heading3">### </tag></tags>第二点，刚强、仁爱、谨守的心</p>
+<p>要做事情肯定会遇到困难，这是必须的，很少有事情是一帆风顺的，所以保罗在这里提醒提摩太不要胆怯，而要刚强、仁爱和谨守的心，我们知道箴言书上说，</p>
+<p><tags><tag kind="blockquote">&gt; </tag></tags>【箴4:23】你要保守你心，胜过保守一切（或作“你要切切保守你心”），因为一生的果效，是由心发出。</p>
+<p>心是我们做事情的基础，如果我们没有心气，我们做什么事情都可能没有信心。而保罗这里要提摩太积极的面对，同时要敢做，要有爱心的去做，要谨慎的去做。这都是我们在服侍的时候，或者我们日常生活中也需要的。不论是我们在教会服侍，还是在我们自己的工作、生活和学习中，我们也要有如此的心，这是神藉保罗提醒我们在世上的态度。我们在世上就是神的见证，如果我们把自己的所有的参与的行动都看为为见证神、见证我们信仰的话，那我们所有的工作的是一种服侍，而这都需要我们有这种心态去生活和工作。</p>
+<p><tags><tag kind="heading3">### </tag></tags>第三点，不以福音为耻</p>
+<p>我知道我们不会这样，但我更鼓励大家再多走一步，我们不仅仅不以福音为耻，我们更以福音为荣。这里面涉及一个很重要的点就是我们信心上需要经历和遇见主，在我们装备上，我们需要对我们所信的确知深信，我们需要不断的操练我们自己对主的依靠和与主的关系，我们也需要在为主做工的过程中，不断的经历主的恩典。同时我们也需要不断的装备我们自己，让我们始终以我们的信仰指导我们的生活，也以我们的信仰为荣。</p>
+<p><tags><tag kind="heading3">### </tag></tags>第四点，背十字架跟随</p>
+<p>经文说“总要按神的能力，与我为福音同受苦难”。神的能力是受限制的吗？神的能力是有不能做的事情吗？我们如果对神的属性有了解的话，我们知道答案是：没有。但这里为什么还说，为福音同受苦难呢？</p>
+<p>其实神的能力是无限的，这我们大家都知道。但神也要我们所有属祂的儿女背起自己的十字架来跟随主。保罗是保罗的十字架的功课，提摩太有提摩太的十字架的功课，而我们每个人都有每个人的功课要学习。而这些功课肯定不是一帆风顺的，而我们在十字架的过程中，我们的可能不受外在身体上会受苦，但我们心志上一定是会不断是被操练的。</p>
+<p>之前我总以为在我们这大的环境中，我们可能不会遭遇外在的逼迫。但我的一个同学，就在三年级最后一个学期，因信仰的缘故就被逼迫，但现在还未出来，据已知的消息是要判，具体量刑多少不知道，所以我们说信仰是要受苦，是要付代价的，不能总是太乐观，我以前就是太乐观了，但现实包括神有时就是藉着很多环境来操练我们，我们以为我们不会遇到的，的确如果无属灵的征战，我们可能真的不会遇到，但正因属灵的征战是如此的真实，我们可能就恰恰会遇上。这不是说神不能，而是也在神的许可的范围内。</p>
+<p><tags><tag kind="heading3">### </tag></tags>总结</p>
+<p>正如我们所看到的，我们现在就是处于一个属灵征战的时代，我们需要警醒，我们也需要如火样积极、热烈，我们更需要刚强，背起自己的十字架来跟随主，求神帮助我们！</p>
+</string>
+</sheet>

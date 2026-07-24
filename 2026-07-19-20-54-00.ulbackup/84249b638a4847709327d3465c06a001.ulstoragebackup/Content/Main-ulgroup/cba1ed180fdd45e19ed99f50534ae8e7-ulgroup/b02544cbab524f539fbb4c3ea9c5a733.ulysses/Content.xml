@@ -1,0 +1,58 @@
+<sheet version="1" app_version="40" known_version="14">
+<markup version="1" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p><tags><tag kind="heading1"># </tag></tags>2026年7月19日</p>
+<p>今天我突然认识到，原来在教会中服侍，也类似在某公司工作，都有为之奋斗的目标（玛门、GOD），</p>
+<p><tags><tag kind="heading2">## </tag></tags>公司目标</p>
+<p>一个公司整体是为玛门奋斗，而教会是为了神的大使命奋斗。都有目标，但目标不同而已。</p>
+<p><tags><tag kind="heading2">##</tag></tags>个人要求</p>
+<p>都有规章制度或者说要求，一个是以金钱多少来对公司有要求，而一个是以符合真道来对教会有要求。如果公司给的金钱多了，就在这个公司努力工作，而一个教会如果不合真道，也意味着有人会离开，不是为了其他，而是道不同，不相为谋。</p>
+<p><tags><tag kind="heading2">## </tag></tags>个人变动</p>
+<p>如果一个人要离职一方面可能是为了更好的发展，或者是为了更高的薪水。而教会也类似，如果一离开一方面可能是为了更好的鉴行大使命，或者是为了自己更好的发展。</p>
+<p><tags><tag kind="heading2">## </tag></tags>个人创业</p>
+<p>公司就不用说了，而如果传道人开始创业了，就是自己单干了，或者有之前教会的帮助，即可能是宣教或者植堂，或者是自己无之前教会帮助，可能是自己重新开始。</p>
+<p>目的是为了什么？一方面我对母会主任牧师有不认同的地方，具体为：</p>
+<p><tags><tag kind="orderedList">1. </tag></tags>对宣教策略不认同，用金钱去影响宣教，希望用这种方式建立事工，这是我个人反对的。这反应了一种作工的态度。而我知道的仅仅是反应在了宣教上，其他应该也有，但我不知道。</p>
+<p><tags><tag kind="orderedList">2. </tag></tags>家长制，说明：这是在毕业之后，我渐渐不认同的。之前不懂，觉得家长制是因其他人不够成熟，导致了牧师所有事情亲力亲为，但现在知道有这方面的原因，但也有牧师希望绝对把控的态度。之前在作公司的时候是这样，而现在治理教会也是如此。之前认为是牧师的能力，现在认同一种说法是牧师习惯使然。不会为他人长远打算，当时ZUO走的时候，牧师认为其不够成熟，但如果不能独立，什么时候能成熟呢？所以这个是矛盾的。简单讲：成全自己，非成全他人。</p>
+<p><tags><tag kind="orderedList">3. </tag></tags>无任何人情味，不是这个不对，而是我个人不能接受。我从2001年就在教会，但当我表达希望出去读书的时候，牧师很坚定的表达本教会无任何的帮助。这让我很寒心，而且也正因这事件导致了我灵视大开。从此看任何事情看的很清楚了，我想这对我个人是好事情。</p>
+<p><tags><tag kind="heading2">## </tag></tags>创业原因</p>
+<p>对于我个人，我希望有我自己的牧会理念的鉴行，我也希望能建立自己神学的教会，而不是一直都是“辅助”牧养，当别人的传声筒。我现在在教会所说的话很多都不是我自己的观点，而是主任牧师的观点，不是说不对，而是很多其实我自己也不是很认同。</p>
+<p>希望在这过程中经历神的大能，经历与神的关系，经历自己生命的成长。</p>
+<p>竭力而行，这个跟环境没有太大的关系，只不过是自己的惰性，在这个安舒的环境中，自己也没有动力，只是完成自己的工作。而无为神作大事的心态。</p>
+<p><tags><tag kind="heading2">## </tag></tags>选择</p>
+<p><tags><tag kind="unorderedList">* </tag></tags>少数民族宣教</p>
+<p><tags><tag kind="unorderedList">* </tag></tags>单纯外地植堂</p>
+<p></p></string>
+</sheet>

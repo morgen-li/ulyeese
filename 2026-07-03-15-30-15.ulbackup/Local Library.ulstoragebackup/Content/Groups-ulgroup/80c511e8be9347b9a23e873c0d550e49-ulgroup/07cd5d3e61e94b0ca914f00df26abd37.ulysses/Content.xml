@@ -1,0 +1,69 @@
+<sheet version="13" app_version="40" known_version="14">
+<markup version="3" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="table" pattern="(tbl)"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="math" pattern="$$"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p anchor="9e16f82d67914405858933fafa41bfaf"><tags><tag kind="heading2">## </tag></tags>你需要了解这点</p>
+<p></p>
+<p>在敲下你的第一句话、第一个词组甚至是第一个字之前，请先全然接受以下这个概念。这会帮助你了解 Ulysses，并让你作为写作者的生涯更加轻松。我保证。</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>书写、书写、书写</p>
+<p>Ulysses 的首要目的就是帮助你写作，将想法落到电子纸张上。其余一切都是次要。我们真的是指一切：编辑、排版、整理、共享、导出、打印、发布，这些都是次要的。如果没有文本，这一切都是空谈。别担心，Ulysses 能做到这些，但需要明确：书写是第一位的。</p>
+<p></p>
+<p anchor="916f379396e14249a25258fbd739c2ac"><tags><tag kind="heading3">### </tag></tags>打字、打字、打字</p>
+<p>你听说过“心流”，对吧？就是那个你应该进入的“心流”状态，书写变得水到渠成，文字仿佛自然而然地从指尖流出。借助 Ulysses，我们已经帮助用户进入心流状态超过 20 年，用的就是一个再简单不过的方法：写作时，就把手放在键盘上。就这么简单。</p>
+<p></p>
+<p anchor="db2e2125b85945c7a3bfcf2377e6d5a2"><tags><tag kind="heading3">### </tag></tags>咔嗒咔嗒</p>
+<p>有想过为什么叫“打字机”吗？因为你是通过打字来写作的，不是在排版，也不是在使用排字机。打字机的键盘上没有“加粗”这个符号，也没有“24点，Arial Black Condensed 字体”这样的键。因为，正如我们所说，这些都是次要的。把视觉层应用到文本上，读者就能区分标题和正文，或者区分重点文本和对话的其他部分。但如果真的<element kind="emph" startTag="_" endTag="_">存在</element>一个叫“标题”的键，或者一个叫“对话”的符号，那不是很酷吗？还是说…已经有一个叫“对话”的符号了？</p>
+<p></p>
+<p anchor="f140c5c6e44e4718b8690720f546564b"><tags><tag kind="heading3">### </tag></tags>标签也只是个两字词</p>
+<p>到现在为止，你可能还没有意识到，在很多时候我们仅使用符号（而不是格式）就能改变文本的意思。我们能想到的是括号，还有引号。在一些语言中，例如西班牙语，问句是置于两个问号之间的，而不是仅以问号结尾。我们还使用横划线来</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>在句子中插入想法，</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>指出引言的出处，或</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>做清单。</p>
+<p></p>
+<p>在 Ulysses 中，我们竭尽所能延续这一概念，在各方面使用有意义的符号，<element kind="strong" startTag="**" endTag="**">没有</element>例外。题目、标题、注释、引语段、<element kind="mark" startTag="::" endTag="::">高亮</element>，都是如此。我们把这些符号称作“标签”，而把这种方法叫做“标记”。</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>那么...</p>
+<p>当我们说“竭尽所能”的时候，我们是认真的。因此，即使是图片、脚注和表格等内容，也能通过输入一些有意义的符号来添加到你的文本中。例如，找一个像下面的空段落，将光标移到开头，然后输入“(tbl)”。没错，tbl，加上括号，不需要引号。</p>
+<p></p>
+<p></p>
+<p></p>
+<p>很酷，不是吗？当然，所有这些效果都能通过其他方式实现，比如借助菜单和按钮。所以，如果你不愿意，也不用刻意去记它们。但我们觉得，你会想要记住的。</p>
+<p></p>
+<p>就这样介绍完了，这就是你唯一需要理解的概念：把手放在键盘上，用符号来表示一切。¡你可以的!</p>
+<p></p></string>
+</sheet>
