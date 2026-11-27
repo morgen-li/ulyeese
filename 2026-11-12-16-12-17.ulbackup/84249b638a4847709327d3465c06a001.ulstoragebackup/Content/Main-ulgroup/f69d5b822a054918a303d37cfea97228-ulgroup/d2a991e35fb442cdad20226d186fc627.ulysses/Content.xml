@@ -1,0 +1,42 @@
+<sheet version="1" app_version="40.2" known_version="14">
+<markup version="1" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p><tags><tag kind="heading1"># </tag></tags>2026年7月28日</p>
+<p>我发现我最近特别爱写东西了，不是为了自己，而是希望能把自己的思想记录下来，整理下自己的思想和认识等等。</p>
+<p>最近教会同工会的周二已经人越来越少了，有人给看病选周二这天，这种做法其实明眼的人一眼就能看出，一次还说的过去，多次就不是巧合，而是故意为之了。但估计牧师也没有办法，也只能是这样。</p>
+<p>我自己对自己说，我不能这样，我在这里一天，我就站好我的岗位，而不能懈怠，这不是我的作风，也不是我做事的方法。</p>
+<p>周六的时候碰到之前留美的PhD，建议我一定不要放下了原文，这个以后去上学入学的时候是要考的，我也有这种认识，也在不断的学习中。背单词吧。</p>
+<p></p></string>
+</sheet>

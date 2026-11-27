@@ -1,0 +1,62 @@
+<sheet version="1" app_version="40.2" known_version="14">
+<markup version="1" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p><tags><tag kind="heading1"># </tag></tags>2026年7月31日</p>
+<p>今天终于把所有的作业完成了，也交了，基本三年的学习告一段落了。接下来就是如何看自己的自学能力了，有基本的计划是：</p>
+<p><tags><tag kind="heading2">## </tag></tags>学历提升：ThM</p>
+<p>2027年6月分报ThM，计划两年完成课程学习且完成论文的写作初稿。即目标是2029年6月毕业，为什么？因为我希望2030年可以离开北京去外地植堂。</p>
+<p>预备：继续学习英语，背英语单词。</p>
+<p><tags><tag kind="heading3">### </tag></tags>方向：</p>
+<p>《马可福音》</p>
+<p><tags><tag kind="heading3">### </tag></tags>目的：</p>
+<p>第一目的是为了这个不被公立认可的学历，这个也就是在门徒系统能被认，其他都会不被认，但无所谓，在门徒神学院可被认就可以，是进入门徒神学院的一条路。</p>
+<p>第二目的是为了测试下自己到底是否是做学问的材料，是否可以走这条路，以备以后继续攻读PhD。</p>
+<p>第三才是能更多上些课，可以能学到些神学知识，但对这个目的不报太大的期望。</p>
+<p><tags><tag kind="heading2">## </tag></tags>预备课程：威敏告白</p>
+<p><tags><tag kind="heading3">### </tag></tags>目的：</p>
+<p>可以讲清楚，讲明白这文本的内容。不但知道What，也要知道Why。</p>
+<p>既然这是目前最符合圣经的，那作为我们认信圣经的群体，我们就应该对其有很深的理解和认识，能自由的讲解和说出其中的所以然。</p>
+<p><tags><tag kind="heading3">### </tag></tags>内容：</p>
+<p>其一、要知道其中的历史背景。</p>
+<p>其二、要明白文本在讲的什么？</p>
+<p>其三、要知道为什么这每讲，其反面是什么？</p>
+<p><tags><tag kind="heading3">### </tag></tags>步骤：</p>
+<p>其一、死嗑文本，继续背。</p>
+<p>其二、看AI推荐的书目。</p>
+<p></p>
+<p></p>
+<p></p>
+<p></p></string>
+</sheet>

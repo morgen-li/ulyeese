@@ -1,0 +1,101 @@
+<sheet version="1" app_version="40.2" known_version="14">
+<markup version="1" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p><tags><tag kind="heading1"># </tag></tags>2026年7月30日</p>
+<p><tags><tag kind="heading2">## </tag></tags>经文</p>
+<p>【可2:27】又对他们说：“安息日是为人设立的，人不是为安息日设立的。</p>
+<p>【可2:28】所以人子也是安息日的主。”</p>
+<p>这段经文是耶稣直接解释“安息日”的经文，而这句话让法利赛人听到却是非常的大不道，他们拘守各种的节期、日子和规条等等，把这些看作比自己的命很重要。但主耶稣这里说“人不是为安息日设立的”即神看重的是人，而不是节期或者日子。</p>
+<p><tags><tag kind="heading3">### </tag></tags>耶稣不是要废弃安息日，而是恢复安息日</p>
+<p>这段经文强调是安息日的重点是什么？安息日的目的是什么？</p>
+<p>一个东西的用途被扭曲，并不意味着这个东西应该废掉，而是应该恢复它原来的目的。</p>
+<p>举个简单的例子：一把刀，本来是切菜的，有人拿去伤人，问题不是刀不好，而是人错误使用了它。同样，安息日原本是神赐给人的礼物，法利赛人却把礼物变成了锁链。</p>
+<p>他们把安息日变成了：一个不能走太远的日子；一个不能治病的日子；一个不能帮助人的日子；一个时时担心犯规的日子。结果，本来应该最轻松的一天，却成为最沉重的一天。</p>
+<p>弟兄姐妹。宗教若失去福音，就一定会变成重担。因为宗教只会不断告诉你：</p>
+<p>你还不够好，你做得还不够，你奉献得还不够，你敬虔得还不够，你祷告得还不够，最后，人永远活在恐惧里面。</p>
+<p>但是福音告诉我们：基督已经成就了一切。</p>
+<p>因此，我们不是为了赚取神的爱而顺服；而是因为已经被神所爱，所以甘心顺服。愿意奉献我们的一切去爱神！</p>
+<p><tags><tag kind="heading3">### </tag></tags>为什么神设立安息日</p>
+<p>讨论这个问题我们需要回到圣经，而不是回到人的传统。</p>
+<p>圣经第一次提到安息日在哪里？不是西奈山，而是《创世记》第二章。</p>
+<p>【创2:2】到第七日，　神造物的工已经完毕，就在第七日歇了他一切的工，安息了。</p>
+<p>那时候：还没有以色列；没有摩西；没有十诫；甚至可能还没有罪进入世界。</p>
+<p>为什么神已经设立安息？</p>
+<p>因为安息不是首先属于律法，<element kind="strong" startTag="**" endTag="**">安息属于创造</element>。</p>
+<p>换句话说：</p>
+<p>神把安息放进整个创造秩序里面，如同：</p>
+<p>白天之后有黑夜。</p>
+<p>劳动之后有休息。</p>
+<p>六天工作，一天安息。</p>
+<p>这是神的创造，所以，加尔文说：神并不是因为疲倦才安息。</p>
+<p>全能的神不会疲倦。神安息，是为了给人立下榜样。</p>
+<p><tags><tag kind="heading3">### </tag></tags>安息日三个重要目的</p>
+<p><tags><tag kind="heading4">#### </tag></tags>第一，是敬拜神。</p>
+<p>安息不是睡懒觉。安息首先意味着：停止自己的工作，转向创造天地的主。现代社会最大的问题是什么？</p>
+<p>不是没有时间，而是没有敬拜的时间。很多人一周七天都很忙：工作（挣钱）、刷手机（娱乐）。最后，一个星期过去了，却没有真正面对神。</p>
+<p>所以真正的安息，不是身体停止工作，是灵魂重新回到神面前，与神面对面亲近神。</p>
+<p>奥古斯丁有一句非常著名的话："我们的心若不安息在你里面，就永远不得安息。"</p>
+<p>今天有多少人睡了八个小时，却依然疲惫！为什么？因为身体睡着了，灵魂没有安息。</p>
+<p><tags><tag kind="heading4">#### </tag></tags>第二，是纪念神的救赎。</p>
+<p>《申命记》第五章重新解释第四条诫命。</p>
+<p>为什么守安息？因为：</p>
+<p>【申5:15】你也要记念你在埃及地作过奴仆，耶和华你　神用大能的手和伸出来的膀臂，将你从那里领出来。因此，耶和华你的　神吩咐你守安息日。</p>
+<p>原来，安息不仅纪念创造，也纪念救赎。</p>
+<p>奴隶没有休息，法老不给休息，埃及不给休息，只有神赐下安息。</p>
+<p>因此，每一次安息日，都是向世界和自己宣告：我不再是奴隶。</p>
+<p>今天，我们虽然离开了埃及，却可能进入另一种奴役：</p>
+<p>有人被工作奴役。</p>
+<p>有人被金钱奴役。</p>
+<p>有人被成功奴役。</p>
+<p>有人被手机奴役。</p>
+<p>最后让我们忘记亲近神，</p>
+<p>那所作的事情已经失去了真正属神的意义。</p>
+<p><tags><tag kind="heading4">#### </tag></tags>第三，是预尝永恒的安息。</p>
+<p>《希伯来书》第四章告诉我们：</p>
+<p>【来4:9】这样看来，必另有一安息日的安息，为　神的子民存留。</p>
+<p>真正的安息，还没有完全来到。</p>
+<p>今天的主日，只是将来天国安息的预演。</p>
+<p>所以我们一直强调：主日不是一种负担，而是一种恩典。不是神夺去一天，而是神赐给我们一天，不是神限制自由，而是神把我们从世界的奴役中释放出来。</p>
+<p>《威斯敏斯特小要理问答》第六十问指出：</p>
+<p>安息日应当分别为圣，用来敬拜神，学习神的话，施行怜悯，并停止属世劳碌和娱乐，除那些出于必须和慈爱的工作之外。</p>
+<p>请注意，这里特别保留了两个例外：“必须”和“慈爱”。</p>
+<p>为什么？因为这是耶稣亲自教导的原则。</p>
+<p>医院需要医生，消防员需要值班，警察需要执勤，照顾病人需要继续，这些都不是违反安息日。</p>
+<p>因为：神从来没有要求人停止爱人。</p>
+<p><tags><tag kind="heading2">## </tag></tags>总结</p>
+<p>我知道大家都有各样的重担担在肩头，很多时候我们忙碌家里的、小组的和教会的等等，这都很好。但我们需要特别留意我们一天中有没有转向神、亲近神的时候，而这作为我们属神的儿女是特别重要。我们需要每天把我们所求、所愿、所作等等带到神的面前，在神里面得真正的安息！</p>
+<p></p>
+<p></p></string>
+</sheet>

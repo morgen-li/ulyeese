@@ -1,0 +1,70 @@
+<sheet version="1" app_version="40.2" known_version="14">
+<markup version="1" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p><tags><tag kind="heading1"># </tag></tags>2026年10月6日</p>
+<p>新疆之旅结束了，很感谢当地弟兄姊妹们的接待，现在在回程的路上，我一直反思与陈牧的深入沟通。</p>
+<p><tags><tag kind="heading2">## </tag></tags>为什么有Plan B？</p>
+<p>自己的长远计划：</p>
+<p>如果我出京去外地牧会五年后如果没有明显的果效，我会选择去读书。为什么和有Plan B？</p>
+<p>陈牧的观点：如果你是蒙召去的外地，为什么会有Plan B？神既然差你去了，你确定了自己的呼召，就应该一无反顾的作下去，而不是给自己Plan B。</p>
+<p>我为什么还会有Plan B呢？</p>
+<p>最近我一直在思想这个问题，我自己总结可能有几方面的原因：</p>
+<p>1，我作事一直有备用计划，这是我自己的长期来的习惯，只有一次例外即蒙召全职，这个是没有任何的退路。当时非常清楚放弃高薪、可能的分红等等，一无反顾的离开自己所喜爱的职业和拥用股份的公司。</p>
+<p>2，我内心一直希望去读书，一方面是呼召（服侍教会），一方面是喜好（学习研究）。但当我看到宣教禾场（灵魂）的需要、牧养（生命）的需要、周围宣教士和牧者的榜样等等，我又不忍心完全的“逃离”。</p>
+<p>3，我2022年蒙召，到目前为止是四年左右的时间，鉴于所服侍教会的特点，对植堂、牧养等没有操练和经验，所以对于如果离京到底会有什么样的果效，我没有信心也没有把握。我相信神最终会负责，我也相信神的同在，但我不希望作了本不属于我的呼召和行动。而且我对少数民族的负担来的本来就比较突然，我们之前谈过。</p>
+<p>我上神学之前我没有离京的想法，那个时候眼里就只有自己所服侍的教会。同学间分享问我服侍方向，我很简单就是“听教会的安排”。但在学习的第三年，随着贵州凯里事件（六个中有我的一个同学）的发生，另一同学对侗族宣教分享，随着对“神的国”的认识。而也同时看到京外服侍需要，教会内卷，教会危机等等，我有了离京想法。但对京外的服侍没有太大的信心和把握。</p>
+<p>随着深入的思考，也可能是一种拖延的逃避，好似“神啊，我去了，也作了，但没有果效。所以我走了”，这种想法，可能也有。</p>
+<p>4，我目前还没有如牧师们的坚定。包括服侍目的地还在祷告寻求中，虽然对成都有一定的倾向但也未完全确定，包括成都的政治形式，之前发生过的事件的影响等等。</p>
+<p>自从毕业很久以来，我也断断续续的一直为这禁食祷告。</p>
+<p>另外：</p>
+<p>A：我们家离京在没有特别拦阻的情况下，具体的时间计划2030年初（在佳佳高中毕业后）。</p>
+<p>B：昨天及今天的讨论就局限在有限的范围内，在事情还未明朗之前，请不要扩大范围。</p>
+<p>代祷：</p>
+<p>烦请您跟师母在可以的情况下为我和我的家祷告，求神带领，也求神悦纳我的心志。</p>
+<p><tags><tag kind="heading2">## </tag></tags>与L牧的说明</p>
+<p>在没有连续两年被问告状的问题的时候，我自己以为与牧师的关系还可以。这其中有几个方面：一是时间，二是经过了考验，三是自己表现自认为也还可以。</p>
+<p>但经过被连续两年问几乎同样的问题事件之后，我反思这其中的意味着什么？</p>
+<p>首先其疑问不是针对我的，其次是妻子和孩子的。而其也能理解很多时候不是我们能管控的，这里面可能比较多的应该是善意的提醒。</p>
+<p>但对我来说，我在意的是其没有能站在我的角度考虑其同工（可能我不算其同工）的难处和问题，这是其一贯的作派。而这也是引起我反思和不再单一眼光看他的开始。而这对我是有益的，从而让我开启了新的思想和达到一新的高度。</p>
+<p>思想教会治理的模式，思想教会同工关系，思想最近几件事情的发生，难免让我担忧起我后续服侍（如果一直在本教会）。</p>
+<p><tags><tag kind="heading3">### </tag></tags>治理模式</p>
+<p>家长制。同时是事无巨细的管控，让下面的工人无任何成长空间。大家不敢也不能做决定，从而导致大家懈怠和等待被安排。资历长的，可以在自己所牧养的片区作些事情，而资历尚浅的，则是等待，只要自己片区不出问题就好，不求有功，但求无过。再加上人性的懈怠，让其不能也不愿做事情，而这不应该是一传道人所应该有的态度和状态。</p>
+<p>“不想成为将军的士兵不是好的士兵”，同样不想成为领袖的工人是否也不是好的神的工人呢？ </p>
+<p>我是雇工？还是工人？</p>
+<p>我是养老？还是作事？</p>
+<p>这是我需要思想的问题，我不是希望成为雇工，我也肯定不是为了养老。</p>
+<p></p>
+<p></p></string>
+</sheet>

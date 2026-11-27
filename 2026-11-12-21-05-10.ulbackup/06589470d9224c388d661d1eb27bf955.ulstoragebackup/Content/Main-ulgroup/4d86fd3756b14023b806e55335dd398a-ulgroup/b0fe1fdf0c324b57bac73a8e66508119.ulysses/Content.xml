@@ -1,0 +1,987 @@
+<sheet version="13" app_version="40.2" known_version="14">
+<markup version="3" identifier="markdownxl" displayName="Markdown XL">
+	<tag definition="heading1" pattern="#"></tag>
+	<tag definition="heading2" pattern="##"></tag>
+	<tag definition="heading3" pattern="###"></tag>
+	<tag definition="heading4" pattern="####"></tag>
+	<tag definition="heading5" pattern="#####"></tag>
+	<tag definition="heading6" pattern="######"></tag>
+	<tag definition="divider" pattern="----"></tag>
+	<tag definition="filename" pattern="@:"></tag>
+	<tag definition="blockquote" pattern="&gt;"></tag>
+	<tag definition="comment" pattern="%%"></tag>
+	<tag definition="orderedList" pattern="\d."></tag>
+	<tag definition="unorderedList" pattern="*"></tag>
+	<tag definition="unorderedList" pattern="+"></tag>
+	<tag definition="unorderedList" pattern="-"></tag>
+	<tag definition="codeblock" pattern="''"></tag>
+	<tag definition="codeblock" pattern="``"></tag>
+	<tag definition="nativeblock" pattern="~~"></tag>
+	<tag definition="table" pattern="(tbl)"></tag>
+	<tag definition="code" startPattern="`" endPattern="`"></tag>
+	<tag definition="delete" startPattern="||" endPattern="||"></tag>
+	<tag definition="emph" startPattern="*" endPattern="*"></tag>
+	<tag definition="emph" startPattern="_" endPattern="_"></tag>
+	<tag definition="inlineComment" startPattern="++" endPattern="++"></tag>
+	<tag definition="inlineNative" startPattern="~" endPattern="~"></tag>
+	<tag definition="mark" startPattern="::" endPattern="::"></tag>
+	<tag definition="strong" startPattern="**" endPattern="**"></tag>
+	<tag definition="strong" startPattern="__" endPattern="__"></tag>
+	<tag definition="annotation" startPattern="{" endPattern="}"></tag>
+	<tag definition="link" startPattern="[" endPattern="]"></tag>
+	<tag definition="footnote" pattern="(fn)"></tag>
+	<tag definition="image" pattern="(img)"></tag>
+	<tag definition="math" pattern="$$"></tag>
+	<tag definition="video" pattern="(vid)"></tag>
+</markup>
+<string xml:space="preserve">
+<p><tags><tag kind="heading1"># </tag></tags>2026年10月13日</p>
+<p>如果你所说的 Adams 圣经辅导所，是指由圣经辅导运动重要代表人物 Jay E. Adams（杰伊·亚当斯） 创立的 Mid-America Institute for Nouthetic Studies（INS，劝戒式辅导研究院），那么我建议以该机构的课程体系为主线，建立一套从神学基础、圣经诠释到实际辅导的系统学习计划。</p>
+<p></p>
+<p>这个机构的核心思想是：以圣经为辅导的权威基础，帮助信徒认识问题、悔改、更新生命，并在基督里成长。它特别强调圣经的充分性、罪与责任、成圣以及教会牧养。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling+1</p>
+<p></p>
+<p></p>
+<p></p>
+<p anchor="921df3ad18d14503aeba5b763aede28b"><tags><tag kind="heading2">## </tag></tags>一、Adams 圣经辅导所的官方学习路径</p>
+<p></p>
+<p>INS 官方建议：必须先学习 Introduction to Nouthetic Counseling，不要跳过。 其他课程都以这门课为基础，最好按照官网排列顺序学习。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling+1</p>
+<p></p>
+<p></p>
+<p></p>
+<p>建议将课程分为四个阶段：</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>第一阶段：建立圣经辅导基础</p>
+<p></p>
+<p>第一优先级</p>
+<p></p>
+<p><tags><tag kind="table">￼</tag></tags><attribute identifier="table"><table><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><row header="YES"><cell><string xml:space="preserve">
+<p>课程</p>
+</string></cell><cell><string xml:space="preserve">
+<p>时长</p>
+</string></cell><cell><string xml:space="preserve">
+<p>学习重点</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Introduction to Nouthetic Counseling</p>
+</string></cell><cell><string xml:space="preserve">
+<p>22小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>劝戒式辅导的基本原则</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Counseling Problems</p>
+</string></cell><cell><string xml:space="preserve">
+<p>15小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>忧虑、愤怒、抑郁、恐惧、罪疚、自杀等问题</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>The Use of Scripture in Counseling</p>
+</string></cell><cell><string xml:space="preserve">
+<p>14小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>圣经释经与辅导中的经文应用</p>
+</string></cell></row></table></attribute></p>
+<p></p>
+<p>这一阶段要掌握：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>什么是圣经辅导？</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经在辅导中具有什么权威？</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何收集受辅者的信息？</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何提出辅导问题？</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何给予盼望？</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何制定家庭作业？</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何帮助人改变？</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>第二阶段：神学与实际牧养</p>
+<p></p>
+<p><tags><tag kind="table">￼</tag></tags><attribute identifier="table"><table><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><row header="YES"><cell><string xml:space="preserve">
+<p>课程</p>
+</string></cell><cell><string xml:space="preserve">
+<p>时长</p>
+</string></cell><cell><string xml:space="preserve">
+<p>学习重点</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Church Discipline</p>
+</string></cell><cell><string xml:space="preserve">
+<p>5小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>教会纪律</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Forgiveness</p>
+</string></cell><cell><string xml:space="preserve">
+<p>5小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>圣经中的饶恕</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Marriage and Family Counseling</p>
+</string></cell><cell><string xml:space="preserve">
+<p>15小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>婚姻与家庭辅导</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Marriage, Divorce, and Remarriage</p>
+</string></cell><cell><string xml:space="preserve">
+<p>5小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>婚姻、离婚与再婚</p>
+</string></cell></row></table></attribute></p>
+<p></p>
+<p>这一阶段重点是把圣经神学应用到具体的人际关系和家庭问题中。</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>第三阶段：辅导方法与神学深化</p>
+<p></p>
+<p><tags><tag kind="table">￼</tag></tags><attribute identifier="table"><table><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><row header="YES"><cell><string xml:space="preserve">
+<p>课程</p>
+</string></cell><cell><string xml:space="preserve">
+<p>时长</p>
+</string></cell><cell><string xml:space="preserve">
+<p>学习重点</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Critical Stages of Biblical Counseling</p>
+</string></cell><cell><string xml:space="preserve">
+<p>10小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>初次辅导、突破阶段、结束辅导</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Theology and Counseling</p>
+</string></cell><cell><string xml:space="preserve">
+<p>14小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>系统神学与辅导的关系</p>
+</string></cell></row></table></attribute></p>
+<p></p>
+<p>特别建议认真学习 Critical Stages，因为它直接涉及实际辅导过程，而不仅仅是理论。</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>第四阶段：专业问题与个案研究</p>
+<p></p>
+<p><tags><tag kind="table">￼</tag></tags><attribute identifier="table"><table><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><row header="YES"><cell><string xml:space="preserve">
+<p>课程</p>
+</string></cell><cell><string xml:space="preserve">
+<p>时长</p>
+</string></cell><cell><string xml:space="preserve">
+<p>学习重点</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Medical Issues in Counseling</p>
+</string></cell><cell><string xml:space="preserve">
+<p>10小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>医疗问题与辅导</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Counseling Women</p>
+</string></cell><cell><string xml:space="preserve">
+<p>12小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>女性辅导相关议题</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Casebook Studies</p>
+</string></cell><cell><string xml:space="preserve">
+<p>22小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>实际辅导个案分析</p>
+</string></cell></row></table></attribute></p>
+<p></p>
+<p>这部分帮助你将前面学到的原则应用到实际案例。</p>
+<p></p>
+<p>课程说明：INS 官网介绍称其完整课程有11门，但当前课程页面显示12个课程标题，其中 Church Discipline 与 Forgiveness 共用课程入口。具体以报名平台的最新课程安排为准。官网估计完整学习约140小时授课，另需阅读约15本书。<element kind="inlineNative" startTag="~" endTag="~">&amp;#x20;</element></p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling+1</p>
+<p></p>
+<p></p>
+<p></p>
+<p>官网：<element kind="link"><attribute identifier="URL">https://nouthetic.org/our-courses/?utm_source=chatgpt.com</attribute>Institute for Nouthetic Studies – 官方课程目录</element>。</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>二、Jay E. Adams 最值得读的核心书籍</p>
+<p></p>
+<p>INS 的负责人 Donn Arms 特别建议圣经辅导学生先直接阅读 Adams 本人的著作，而不是只阅读其他人对他的介绍。</p>
+<p></p>
+<p>他特别指出三本基础著作是必读书。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling</p>
+<p></p>
+<p></p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://images.openai.com/static-rsc-4/DF8cvBJOaZ_jiDfIJHJZKXZs-CSG7EXRR2Y3xRbMrqfHR-IVf6UOh268S1hL3ArIBaIxzVgTzPP899-qSKhYplD_efEMJ_kO5SrFz2aEIXhR3A7bQKLQDABHavvvr_wQD4wLYLQ5nYxE6qM4LwJoxvucxwC0Qv2-lXRyG-B5CB8?purpose=inline</attribute>Competent to Counsel: Introduction to Nouthetic Counseling (Paperback) – CUM Books</element></p>
+<p></p>
+<p>1<escape>\.</escape> Competent to Counsel</p>
+<p></p>
+<p>中文名：《成功的辅导》或《圣灵的劝戒》</p>
+<p></p>
+<p>首本必读</p>
+<p></p>
+<p>内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经辅导的基本理论</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经的充分性</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>劝戒式辅导的意义</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>基督徒如何帮助别人改变</p>
+<p></p>
+<p>这是理解 Adams 辅导体系的起点。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://www.chinesebiblicalcounseling.net\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>chinesebiblicalcounseling.net+1</p>
+<p></p>
+<p></p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://images.openai.com/static-rsc-4/kVaTo7XFy2Uw7cmX8Q491tmkxjt4M_Bswl84kZSEYCLYFgNZbLjPc0fwvVaOJ4jJ4_B9OebQZ3E2JPyUB7Z7ir94dpNHhMozucFSUh7s3RMBcG24iUO7WgNM0edrlO_YedP8LfEGHV27g0GPnG7N1j0sVjrXgcNoomqMaW31bdA?purpose=inline</attribute>The Christian Counselor's Manual</element></p>
+<p></p>
+<p>2<escape>\.</escape> The Christian Counselor's Manual</p>
+<p></p>
+<p>中文名：《胜任辅导：圣灵的劝戒实践本》</p>
+<p></p>
+<p>首阶段必读</p>
+<p></p>
+<p>内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何进行辅导面谈</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何收集资料</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何提出问题</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何制定辅导计划</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何布置家庭作业</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何处理愤怒、忧虑、抑郁等问题</p>
+<p></p>
+<p>这是理论转向实际操作的重要教材。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://www.chinesebiblicalcounseling.net\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>chinesebiblicalcounseling.net+1</p>
+<p></p>
+<p></p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://images.openai.com/static-rsc-4/lEccmuoA0CQTqriEkxPqv6oRSBkImDzQswPUuuePqbaJqSXVOHmiz8ZpvUc7EcoQaQuRSPh1fqBjvGx2Rm28Ul9ZLi6egc0YE-xs1_naYR1Y8LathBTyudtPjohPqrkEBVOyJaWUzzpxDwebVocQXUcc8Go9yifRYXGfwzcdyQw?purpose=inline</attribute>A Theology of Christian Counseling eBook by Jay E. Adams - EPUB | Rakuten Kobo United States</element></p>
+<p></p>
+<p>3<escape>\.</escape> A Theology of Christian Counseling: More Than Redemption</p>
+<p></p>
+<p>中文名：《远超救赎：圣经辅导神学》</p>
+<p></p>
+<p>内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>神论与圣经辅导</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>人论与罪论</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>救赎与成圣</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经的权威</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>系统神学如何影响辅导实践</p>
+<p></p>
+<p>这本书帮助建立辅导背后的神学体系。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://rtf-usa.com\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>rtf-usa.com+1</p>
+<p></p>
+<p></p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>另外七本值得学习的书</p>
+<p></p>
+<p><tags><tag kind="table">￼</tag></tags><attribute identifier="table"><table><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><row header="YES"><cell><string xml:space="preserve">
+<p>英文书名</p>
+</string></cell><cell><string xml:space="preserve">
+<p>作者</p>
+</string></cell><cell><string xml:space="preserve">
+<p>学习目的</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>How to Help People Change</p>
+</string></cell><cell><string xml:space="preserve">
+<p>Jay Adams</p>
+</string></cell><cell><string xml:space="preserve">
+<p>掌握帮助人改变的四步过程</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>The Christian Counselor's Casebook</p>
+</string></cell><cell><string xml:space="preserve">
+<p>Jay Adams</p>
+</string></cell><cell><string xml:space="preserve">
+<p>训练个案分析</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Critical Stages of Biblical Counseling</p>
+</string></cell><cell><string xml:space="preserve">
+<p>Jay Adams</p>
+</string></cell><cell><string xml:space="preserve">
+<p>学习辅导各个阶段</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Ready to Restore</p>
+</string></cell><cell><string xml:space="preserve">
+<p>Jay Adams</p>
+</string></cell><cell><string xml:space="preserve">
+<p>平信徒辅导入门</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Committed to Craftsmanship in Biblical Counseling</p>
+</string></cell><cell><string xml:space="preserve">
+<p>Jay Adams</p>
+</string></cell><cell><string xml:space="preserve">
+<p>提升辅导实践能力</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Insight and Creativity in Christian Counseling</p>
+</string></cell><cell><string xml:space="preserve">
+<p>Jay Adams</p>
+</string></cell><cell><string xml:space="preserve">
+<p>深入理解辅导方法</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>The Grand Demonstration</p>
+</string></cell><cell><string xml:space="preserve">
+<p>Jay Adams</p>
+</string></cell><cell><string xml:space="preserve">
+<p>深入研究 Adams 的思想</p>
+</string></cell></row></table></attribute></p>
+<p></p>
+<p>其中后三本是 INS 负责人特别推荐的进阶阅读书目。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling+1</p>
+<p></p>
+<p></p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>三、建议补充阅读的其他圣经辅导学者</p>
+<p></p>
+<p>如果只读 Adams，容易只熟悉这一种辅导传统。我建议在掌握 Adams 基础之后，继续阅读以下学者。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://images.openai.com/static-rsc-4/n9x7yRIf7MGDEMi-YZ7axM1_gmlzXZk0_wHhqkFRU-NM89Sk8031rPrp33VD6-irz0b5K3U9UiK6aBodPJ-JMjMX67ao_HXStyobDZ4Njx_6w4cihauQTRv1UiGdKyBMMV8Ej8H7A2dAHB2SOLI-eyH28UgL0U2WlDV_UgWCoX8?purpose=inline</attribute>The Biblical Counseling Movement: History and Context | Paperback | By David Powlison</element></p>
+<p></p>
+<p>David Powlison</p>
+<p></p>
+<p>The Biblical Counseling Movement: History and Context</p>
+<p></p>
+<p>了解圣经辅导运动的历史、发展及内部差异。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://images.openai.com/static-rsc-4/ZVTs2Assd129z6ImSCquanQqtuvgZ8ljff5j_r1aSFBsLbDMxTV4-dv_ecyspo3Ql_AfNKA7prif5HAvlWWcYAbND7UaSgHiN3cVfs-7dX96zzSJ7fQzwc91VwV5iysXuTbYG8aDQ222pR2EjItR2T1BgAhFnnItSQw4CjJ9GLE?purpose=inline</attribute>The Biblical Counseling Movement After Adams - Gracebooks New Zealand</element></p>
+<p></p>
+<p>Heath Lambert</p>
+<p></p>
+<p>The Biblical Counseling Movement After Adams</p>
+<p></p>
+<p>研究 Adams 之后圣经辅导运动的发展。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://images.openai.com/static-rsc-4/hjksH50tM97yJgWWQMDmM7pslu6usxafl8-FSJnipxKDhKpQUh6IuDZZ2s8KGavUlwkD3NlF8zi42XhoTjnB63vY-aRihsryHjR_gISnpYg3-PnDuEh2PDJSwiHBU4pDRqjFOYWrSDZV3Hti7-qohSfw8DXXNxRC5o_wenwb7lc?purpose=inline</attribute>Seeing with New Eyes</element></p>
+<p></p>
+<p>David Powlison</p>
+<p></p>
+<p>Seeing with New Eyes</p>
+<p></p>
+<p>学习如何从圣经角度理解人的处境和生命问题。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://images.openai.com/static-rsc-4/W_YPipDa3ZvoWb15TCzLbjwhxjPcCG2MtNApMGhit9sIBeXXoe110ODjgjP9EGJRDMikpO-fS8ieHJIvh6xLtNJ88pRPO_IG4KyHCxcwzjiMg2wXjkv2iPE6Fy2y8_4df9fCEGEHf_BGHiGo69EJ-iIX6WUymkk0QqKCZ5i2CIY?purpose=inline</attribute>Instruments in the Redeemer's Hands</element></p>
+<p></p>
+<p>Paul David Tripp</p>
+<p></p>
+<p>Instruments in the Redeemer's Hands</p>
+<p></p>
+<p>学习如何通过门徒训练和彼此服事帮助人改变。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://images.openai.com/static-rsc-4/HtnF7tgF7sqrUZ2wQXwo49mpJXxk7cfuFbFdTtfx2JeeA0nR_O4lKRzBan2z3ZPjMjxRbfylMc8ZyNnw_iXtvoeYVT9DjVRdJbKtN_zRHX6uaZJ8Lf4v40xnXAN-gYaXpiw0-WFAgqnCm3xWstPOF8o5em5waIZWSJPvFUBtySc?purpose=inline</attribute>Speaking Truth in Love: Counsel in Community by David Powlison, M.Div.  – Biblical Counseling Books</element></p>
+<p></p>
+<p>David Powlison</p>
+<p></p>
+<p>Speaking the Truth in Love</p>
+<p></p>
+<p>学习真理、爱心和实际辅导之间的关系。</p>
+<p></p>
+<p>以上几本也出现在 INS 负责人推荐的圣经辅导延伸阅读书目中。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling</p>
+<p></p>
+<p></p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>四、推荐的实际学习顺序</p>
+<p></p>
+<p>如果你希望真正建立一套完整的圣经辅导知识体系，我建议按照以下顺序阅读：</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>Adams 圣经辅导学习路线</p>
+<p></p>
+<p><tags><tag kind="orderedList">1. </tag></tags>基础理论</p>
+<p><tags><tag kind="orderedList">   2. </tag></tags>Competent to Counsel</p>
+<p><tags><tag kind="orderedList">   3. </tag></tags>Introduction to Nouthetic Counseling</p>
+<p><tags><tag kind="orderedList">2. </tag></tags>辅导神学</p>
+<p><tags><tag kind="orderedList">   5. </tag></tags>A Theology of Christian Counseling</p>
+<p><tags><tag kind="orderedList">   6. </tag></tags>The Use of Scripture in Counseling</p>
+<p><tags><tag kind="orderedList">   7. </tag></tags>Theology and Counseling</p>
+<p><tags><tag kind="orderedList">3. </tag></tags>实际辅导技术</p>
+<p><tags><tag kind="orderedList">   9. </tag></tags>The Christian Counselor's Manual</p>
+<p><tags><tag kind="orderedList">   10. </tag></tags>How to Help People Change</p>
+<p><tags><tag kind="orderedList">   11. </tag></tags>Counseling Problems</p>
+<p><tags><tag kind="orderedList">4. </tag></tags>个案与实践</p>
+<p><tags><tag kind="orderedList">   13. </tag></tags>Critical Stages of Biblical Counseling</p>
+<p><tags><tag kind="orderedList">   14. </tag></tags>The Christian Counselor's Casebook</p>
+<p><tags><tag kind="orderedList">   15. </tag></tags>INS Casebook Studies</p>
+<p><tags><tag kind="orderedList">5. </tag></tags>拓展与比较</p>
+<p><tags><tag kind="orderedList">   17. </tag></tags>The Biblical Counseling Movement</p>
+<p><tags><tag kind="orderedList">   18. </tag></tags>The Biblical Counseling Movement After Adams</p>
+<p><tags><tag kind="orderedList">   19. </tag></tags>Instruments in the Redeemer's Hands</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>五、特别需要注意的两个问题</p>
+<p></p>
+<p>1<escape>\.</escape> Adams 的证书不等于专业学位或 ACBC 认证。</p>
+<p></p>
+<p>INS 的课程完成证书可以满足 ACBC 认证第一阶段的基础训练要求，但不代表已经获得 ACBC 辅导员认证。后者还需要考试和受监督的辅导实践。INS 自己也明确说明其课程不授予学位，也不是学术认证项目。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling</p>
+<p></p>
+<p></p>
+<p></p>
+<p>2<escape>\.</escape> 圣经辅导不能取代医学和临床心理治疗。</p>
+<p></p>
+<p>INS 本身设有医疗问题课程，也说明会在怀疑存在生理病因时转介医生。不过，涉及精神疾病、严重抑郁、自杀风险、双相障碍等问题时，应与合资格的医疗和心理健康专业人员合作。不能仅凭辅导理论自行停用精神科药物。美国国家精神卫生研究所也明确指出，精神科药物可能是治疗的重要组成部分，停药应由医疗专业人员指导。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling+2</p>
+<p></p>
+<p></p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>我的最终建议</p>
+<p></p>
+<p>如果你只准备先买五本书，我会这样排列：</p>
+<p></p>
+<p><tags><tag kind="orderedList">1. </tag></tags>《圣灵的劝戒》（Competent to Counsel）</p>
+<p><tags><tag kind="orderedList">2. </tag></tags>《胜任辅导》（Christian Counselor's Manual）</p>
+<p><tags><tag kind="orderedList">3. </tag></tags>《远超救赎》（A Theology of Christian Counseling）</p>
+<p><tags><tag kind="orderedList">4. </tag></tags>How to Help People Change</p>
+<p><tags><tag kind="orderedList">5. </tag></tags>The Biblical Counseling Movement: History and Context</p>
+<p></p>
+<p>最重要的是：先把 Adams 的神学基础和辅导方法学扎实，再学习其他流派，而不是一开始就混合不同体系。</p>
+<p></p>
+<p>如果你的目标是在中国大陆教会建立系统的圣经辅导事工，我建议下一步制定一份 12个月圣经辅导课程表，把 Adams 的11门课程、核心书籍、圣经经文研读、个案练习和其他辅导流派的比较结合起来。</p>
+<p></p>
+<p><tags><tag kind="heading1"># </tag></tags>12个月圣经辅导系统学习计划</p>
+<p></p>
+<p>以 Jay E. Adams / INS（Mid-America Institute for Nouthetic Studies）为主线</p>
+<p></p>
+<p><tags><tag kind="heading1"># </tag></tags>12个月</p>
+<p></p>
+<p>从圣经辅导理论到实际个案分析</p>
+<p></p>
+<p><tags><tag kind="heading1"># </tag></tags>149小时</p>
+<p></p>
+<p>按 INS 官网课程逐项计算的课程时长</p>
+<p></p>
+<p><tags><tag kind="heading1"># </tag></tags>6–8小时</p>
+<p></p>
+<p>建议每周总学习时间</p>
+<p></p>
+<p><tags><tag kind="heading1"># </tag></tags>5本</p>
+<p></p>
+<p>核心教材优先阅读</p>
+<p></p>
+<p><tags><tag kind="heading1"># </tag></tags>12份</p>
+<p></p>
+<p>每月学习成果与作业</p>
+<p></p>
+<p>注意：INS 官网称完整课程为11门，但课程目录展示12个课程主题。149小时是按目录列出的各项时长相加，并非官方另行公布的总时数。</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>一、总体教学目标</p>
+<p></p>
+<p>完成12个月之后，希望具备以下能力：</p>
+<p></p>
+<p><tags><tag kind="orderedList">1. </tag></tags>理解圣经辅导的神学基础。</p>
+<p><tags><tag kind="orderedList">2. </tag></tags>掌握圣经释经和经文应用原则。</p>
+<p><tags><tag kind="orderedList">3. </tag></tags>认识罪、苦难、成圣、救赎与人的生命问题之间的关系。</p>
+<p><tags><tag kind="orderedList">4. </tag></tags>掌握初次辅导、资料收集、问题分析、家庭作业和跟进方法。</p>
+<p><tags><tag kind="orderedList">5. </tag></tags>能够分析常见辅导问题和书面个案。</p>
+<p><tags><tag kind="orderedList">6. </tag></tags>了解 Adams、Powlison、Tripp 等不同圣经辅导学者的思想。</p>
+<p><tags><tag kind="orderedList">7. </tag></tags>知道教会辅导的权限、伦理界限，以及何时需要转介专业人员。</p>
+<p></p>
+<p>课程次序遵循 INS 的建议：先完成 Introduction to Nouthetic Counseling，再按照课程目录继续学习。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling+1</p>
+<p></p>
+<p></p>
+<p></p>
+<p anchor="bea58dc4ebc74dc295487d4aaae57d48"><tags><tag kind="heading2">## </tag></tags>二、12个月课程安排</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>第一阶段：建立辅导基础（第1—3个月）</p>
+<p></p>
+<p>基础阶段</p>
+<p></p>
+<p>第1个月：圣经辅导导论</p>
+<p></p>
+<p>INS：Introduction to Nouthetic Counseling · 22小时</p>
+<p></p>
+<p>核心教材： Jay E. Adams, Competent to Counsel</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经辅导的定义和历史。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>劝戒式辅导（Nouthetic Counseling）的三个核心要素。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经的充分性与权威。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>人的罪、责任、苦难与改变。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>辅导中的资料收集、提问、盼望和家庭作业。</p>
+<p></p>
+<p>圣经研读：创世记1—3章、诗篇19篇、提摩太后书3:14—17、彼得后书1:3—4。</p>
+<p></p>
+<p>月末作业： 写一篇约2000字的《圣经辅导基本神学立场》，说明圣经辅导是什么，以及它与普通谈话有什么区别。</p>
+<p></p>
+<p>第2个月：常见辅导问题</p>
+<p></p>
+<p>INS：Counseling Problems · 15小时</p>
+<p></p>
+<p>核心教材： Jay E. Adams, The Christian Counselor's Manual</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>忧虑与恐惧。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>愤怒与苦毒。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>抑郁、悲伤与失望。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>罪疚与悔改。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>生活中反复出现的罪。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>自杀风险的识别与转介。</p>
+<p></p>
+<p>圣经研读：诗篇32、38、42、51篇；马太福音6:25—34；以弗所书4:25—32。</p>
+<p></p>
+<p>月末作业： 选择忧虑、愤怒、罪疚三个主题，各写一份圣经主题研究，包含经文背景、神学原则、实际应用和不能贸然下结论的地方。</p>
+<p></p>
+<p>第3个月：辅导中的圣经使用</p>
+<p></p>
+<p>INS：The Use of Scripture in Counseling · 14小时</p>
+<p></p>
+<p>核心教材： Jay E. Adams, How to Help People Change</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经释经学基本原则。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>历史背景、上下文和文体。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何避免断章取义。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何区分描述性经文与规范性教导。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何把经文应用到实际生命问题。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何避免用经文简单压制受辅者的感受。</p>
+<p></p>
+<p>圣经研读：提摩太后书2:15；罗马书15:4；雅各书1:19—25；希伯来书4:12—13。</p>
+<p></p>
+<p>月末作业： 完成5篇辅导主题的经文释经报告，每篇约1000字。</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>第二阶段：教会、关系与婚姻辅导（第4—6个月）</p>
+<p></p>
+<p>第4个月：教会纪律与饶恕</p>
+<p></p>
+<p>INS：Church Discipline · 5小时；Forgiveness · 5小时</p>
+<p></p>
+<p>核心教材： Jay E. Adams, The Christian Counselor's Manual（相关章节）</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>马太福音18章的教会纪律原则。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>教会领袖的责任。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>劝戒、认罪、悔改与恢复。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>饶恕的圣经定义。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>饶恕、和好、信任重建之间的区别。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何避免把饶恕变成强迫受害者继续承受伤害。</p>
+<p></p>
+<p>圣经研读：马太福音18:15—20；哥林多后书2:5—11；加拉太书6:1—2；以弗所书4:31—32。</p>
+<p></p>
+<p>月末作业： 制定一份教会辅导及纪律流程草案，并分析一个有关饶恕的模拟案例。</p>
+<p></p>
+<p>第5个月：婚姻与家庭辅导</p>
+<p></p>
+<p>INS：Marriage and Family Counseling · 15小时</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经中的婚姻观。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>丈夫与妻子的责任。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>婚姻沟通和冲突处理。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>金钱、性生活和忠诚问题。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>亲子关系与家庭教育。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何进行夫妻共同辅导。</p>
+<p></p>
+<p>圣经研读：创世记1—2章；以弗所书5:21—33；6:1—4；歌罗西书3:18—21；申命记6:4—9。</p>
+<p></p>
+<p>月末作业： 编写一份夫妻辅导模拟个案，包含初次面谈、问题分析、辅导目标和后续跟进。</p>
+<p></p>
+<p>第6个月：婚姻、离婚与再婚</p>
+<p></p>
+<p>INS：Marriage, Divorce, and Remarriage · 5小时</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经中的婚姻盟约。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>离婚相关经文。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>再婚的神学争议。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>不同基督教传统的解释。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>教会如何处理复杂婚姻个案。</p>
+<p></p>
+<p>圣经研读：马太福音5:31—32；19:1—12；马可福音10:1—12；哥林多前书7章。</p>
+<p></p>
+<p>月末作业： 写一篇3000字的婚姻、离婚与再婚神学立场报告，列出不同解释及其经文依据。</p>
+<p></p>
+<p>特别要求：涉及家庭暴力、胁迫或现实安全风险时，优先保障当事人的安全，不得简单要求双方共同辅导或立即和好。</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>第三阶段：辅导技术与神学深化（第7—8个月）</p>
+<p></p>
+<p>第7个月：圣经辅导的关键阶段</p>
+<p></p>
+<p>INS：Critical Stages of Biblical Counseling · 10小时</p>
+<p></p>
+<p>核心教材： Jay E. Adams, The Christian Counselor's Manual</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>初次辅导面谈。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>资料收集与问题识别。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>突破性辅导阶段。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>辅导目标和家庭作业。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>辅导结束与持续跟进。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何评估辅导是否有进展。</p>
+<p></p>
+<p>圣经研读：马可福音1章；约翰福音4章；路加福音19章；帖撒罗尼迦前书5:14。</p>
+<p></p>
+<p>月末作业： 完成三个模拟辅导记录：</p>
+<p></p>
+<p><tags><tag kind="orderedList">1. </tag></tags>初次面谈记录。</p>
+<p><tags><tag kind="orderedList">2. </tag></tags>中期辅导计划。</p>
+<p><tags><tag kind="orderedList">3. </tag></tags>最终评估报告。</p>
+<p></p>
+<p>第8个月：系统神学与圣经辅导</p>
+<p></p>
+<p>INS：Theology and Counseling · 14小时</p>
+<p></p>
+<p>核心教材： Jay E. Adams, A Theology of Christian Counseling: More Than Redemption</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>神论。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经论。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>人论。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>罪论。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>基督论与救赎论。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣灵论。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>成圣论。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>教会论与末世论。</p>
+<p></p>
+<p>圣经研读：罗马书3—8章、12章；加拉太书5—6章；以弗所书1—4章。</p>
+<p></p>
+<p>月末作业： 制作一份系统神学与辅导关系图，解释每个主要教义如何影响对人的理解、问题分析和辅导目标。</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>第四阶段：专业议题与个案研究（第9—11个月）</p>
+<p></p>
+<p>第9个月：辅导中的医学问题</p>
+<p></p>
+<p>INS：Medical Issues in Counseling · 10小时</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>身体与心理之间的关系。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>药物治疗与辅导的关系。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>睡眠问题。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>饮食障碍。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>ADHD等医学议题。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>牧师与医生如何合作。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>如何判断何时需要专业医疗评估。</p>
+<p></p>
+<p>圣经研读：哥林多前书6:19—20；哥林多后书12:7—10；雅各书5:14—16。</p>
+<p></p>
+<p>月末作业： 编写一份教会辅导转介指引，列明需要医疗、精神健康或其他专业人员介入的情况。</p>
+<p></p>
+<p>特别要求：不自行诊断精神疾病，不要求受辅者停药。严重抑郁、自杀风险、精神病性症状等需要及时专业评估。</p>
+<p></p>
+<p>第10个月：女性辅导</p>
+<p></p>
+<p>INS：Counseling Women · 12小时</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>女性辅导者的角色。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>婚姻与家庭问题。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>与非信徒丈夫共同生活。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>操控与人际关系问题。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>女性在教会中的牧养需要。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>辅导中的界限和保护。</p>
+<p></p>
+<p>圣经研读：箴言31章；提多书2:3—5；彼得前书3章。</p>
+<p></p>
+<p>月末作业： 编写两个女性辅导模拟个案，并说明如何在圣经原则、个人处境和安全保障之间作出判断。</p>
+<p></p>
+<p>第11个月：圣经辅导个案研究</p>
+<p></p>
+<p>INS：Casebook Studies · 22小时</p>
+<p></p>
+<p>核心教材： Jay E. Adams, The Christian Counselor's Casebook</p>
+<p></p>
+<p>学习内容：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>逐个分析书中案例。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>识别受辅者的主要问题。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>分辨事实、推论和判断。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>找出相关圣经原则。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>制定辅导目标。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>设计家庭作业。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>评估辅导进展与转介需要。</p>
+<p></p>
+<p>月末作业： 至少完成5份完整书面个案分析，每份约2000字。</p>
+<p></p>
+<p>这一个月是整个课程最重要的实践训练之一。</p>
+<p></p>
+<p><tags><tag kind="heading3">### </tag></tags>第五阶段：整合与独立评估（第12个月）</p>
+<p></p>
+<p>毕业整合阶段</p>
+<p></p>
+<p>第12个月：不同圣经辅导传统的比较与综合</p>
+<p></p>
+<p>这一阶段不再增加 INS 新课程，而是整合前11个月的知识。</p>
+<p></p>
+<p>建议阅读：</p>
+<p></p>
+<p><tags><tag kind="table">￼</tag></tags><attribute identifier="table"><table><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><row header="YES"><cell><string xml:space="preserve">
+<p>书籍</p>
+</string></cell><cell><string xml:space="preserve">
+<p>作者</p>
+</string></cell><cell><string xml:space="preserve">
+<p>研究目的</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>The Biblical Counseling Movement: History and Context</p>
+</string></cell><cell><string xml:space="preserve">
+<p>David Powlison</p>
+</string></cell><cell><string xml:space="preserve">
+<p>圣经辅导运动历史</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Instruments in the Redeemer's Hands</p>
+</string></cell><cell><string xml:space="preserve">
+<p>Paul David Tripp</p>
+</string></cell><cell><string xml:space="preserve">
+<p>生命改变与门徒训练</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>Seeing with New Eyes</p>
+</string></cell><cell><string xml:space="preserve">
+<p>David Powlison</p>
+</string></cell><cell><string xml:space="preserve">
+<p>圣经视角下理解人的问题</p>
+</string></cell></row></table></attribute></p>
+<p></p>
+<p>重点比较：</p>
+<p></p>
+<p><tags><tag kind="orderedList">1. </tag></tags>Adams 的劝戒式辅导。</p>
+<p><tags><tag kind="orderedList">2. </tag></tags>Powlison 的圣经辅导思想。</p>
+<p><tags><tag kind="orderedList">3. </tag></tags>Tripp 的门徒训练与生命改变模式。</p>
+<p><tags><tag kind="orderedList">4. </tag></tags>整合取向的基督教辅导。</p>
+<p><tags><tag kind="orderedList">5. </tag></tags>临床心理学与精神医学在教会辅导中的角色。</p>
+<p></p>
+<p>最终毕业作业：</p>
+<p></p>
+<p>提交一份约5000—8000字的综合报告，题目：</p>
+<p></p>
+<p>《圣经辅导的神学基础、实践方法及其在教会牧养中的应用》。</p>
+<p></p>
+<p>报告包括：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经辅导的定义。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>圣经充分性的神学立场。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>人论、罪论与成圣论。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>Adams 辅导模式。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>其他圣经辅导传统的比较。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>医疗与临床转介界限。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>教会辅导制度设计。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>两个完整模拟个案。</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>三、每周具体学习时间表</p>
+<p></p>
+<p>建议每周学习6—8小时，课程较重的第1个月和第11个月可以增加到8—9小时。</p>
+<p></p>
+<p><tags><tag kind="table">￼</tag></tags><attribute identifier="table"><table><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><row header="YES"><cell><string xml:space="preserve">
+<p>学习活动</p>
+</string></cell><cell><string xml:space="preserve">
+<p>每周时间</p>
+</string></cell><cell><string xml:space="preserve">
+<p>具体要求</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>INS 视频课程</p>
+</string></cell><cell><string xml:space="preserve">
+<p>3—4小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>听课、整理笔记</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>指定书籍</p>
+</string></cell><cell><string xml:space="preserve">
+<p>1—2小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>精读、记录重点</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>圣经研读</p>
+</string></cell><cell><string xml:space="preserve">
+<p>1小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>观察经文、解释经文</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>个案练习</p>
+</string></cell><cell><string xml:space="preserve">
+<p>1小时</p>
+</string></cell><cell><string xml:space="preserve">
+<p>模拟辅导、写案例</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>合计</p>
+</string></cell><cell><string xml:space="preserve">
+<p>6—8小时</p>
+</string></cell><cell><string xml:space="preserve">
+</string></cell></row></table></attribute></p>
+<p></p>
+<p>建议采用以下节奏：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags>周一：学习课程。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>周二：继续课程并整理笔记。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>周三：阅读指定书籍。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>周四：进行圣经专题研读。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>周五：整理神学问题。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>周六：个案练习。</p>
+<p><tags><tag kind="unorderedList">- </tag></tags>周日：复习和反思。</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>四、需要建立的五本学习笔记</p>
+<p></p>
+<p>我建议不要只看视频和读书，而要建立自己的圣经辅导知识体系。</p>
+<p></p>
+<p><tags><tag kind="table">￼</tag></tags><attribute identifier="table"><table><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><row header="YES"><cell><string xml:space="preserve">
+<p>笔记</p>
+</string></cell><cell><string xml:space="preserve">
+<p>内容</p>
+</string></cell><cell><string xml:space="preserve">
+<p>最终目标</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>1. 圣经辅导神学</p>
+</string></cell><cell><string xml:space="preserve">
+<p>圣经论、人论、罪论、救赎论、成圣论</p>
+</string></cell><cell><string xml:space="preserve">
+<p>建立神学框架</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>2. 圣经主题索引</p>
+</string></cell><cell><string xml:space="preserve">
+<p>忧虑、愤怒、饶恕、婚姻、苦难等</p>
+</string></cell><cell><string xml:space="preserve">
+<p>建立经文资料库</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>3. 辅导方法</p>
+</string></cell><cell><string xml:space="preserve">
+<p>面谈、提问、资料收集、家庭作业</p>
+</string></cell><cell><string xml:space="preserve">
+<p>掌握辅导流程</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>4. 个案研究</p>
+</string></cell><cell><string xml:space="preserve">
+<p>案例、分析、辅导目标、跟进</p>
+</string></cell><cell><string xml:space="preserve">
+<p>培养实际判断能力</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>5. 神学比较</p>
+</string></cell><cell><string xml:space="preserve">
+<p>Adams、Powlison、Tripp及其他传统</p>
+</string></cell><cell><string xml:space="preserve">
+<p>建立辨别能力</p>
+</string></cell></row></table></attribute></p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>五、每个月的考核标准</p>
+<p></p>
+<p>建议采用以下考核方式：</p>
+<p></p>
+<p>每月学习成绩构成</p>
+<p></p>
+<p>课程完成情况</p>
+<p></p>
+<p>25%</p>
+<p></p>
+<p>圣经研读与释经</p>
+<p></p>
+<p>25%</p>
+<p></p>
+<p>指定书籍阅读</p>
+<p></p>
+<p>20%</p>
+<p></p>
+<p>实际作业与个案分析</p>
+<p></p>
+<p>30%</p>
+<p></p>
+<p>建议合格线：80分</p>
+<p></p>
+<p>这是一套建议的自学考核标准，不是 INS 官方评分制度。</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>六、学习结束后应该达到什么水平？</p>
+<p></p>
+<p><tags><tag kind="table">￼</tag></tags><attribute identifier="table"><table><column alignment="natural" sizingMode="fill"></column><column alignment="natural" sizingMode="fill"></column><row header="YES"><cell><string xml:space="preserve">
+<p>能力</p>
+</string></cell><cell><string xml:space="preserve">
+<p>预期成果</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>神学基础</p>
+</string></cell><cell><string xml:space="preserve">
+<p>能解释圣经辅导的主要神学依据</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>圣经释经</p>
+</string></cell><cell><string xml:space="preserve">
+<p>能正确解释并应用相关经文</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>辅导理论</p>
+</string></cell><cell><string xml:space="preserve">
+<p>能解释 Adams 的劝戒式辅导方法</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>辅导实践</p>
+</string></cell><cell><string xml:space="preserve">
+<p>能完成模拟辅导流程</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>个案分析</p>
+</string></cell><cell><string xml:space="preserve">
+<p>能撰写结构完整的辅导个案报告</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>神学辨别</p>
+</string></cell><cell><string xml:space="preserve">
+<p>能比较不同圣经辅导传统</p>
+</string></cell></row><row><cell><string xml:space="preserve">
+<p>牧养实践</p>
+</string></cell><cell><string xml:space="preserve">
+<p>能参与教会监督下的辅导服事</p>
+</string></cell></row></table></attribute></p>
+<p></p>
+<p>这里有一个重要界限：完成这12个月自学，不等于取得临床心理师资格，也不等于完成专业辅导员认证。真实个案应在教会监督下进行；涉及自杀风险、严重精神疾病、虐待或家庭暴力时，应及时联系合资格的医疗、心理健康及保护服务人员。</p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>七、关于进一步取得 ACBC 认证</p>
+<p></p>
+<p>如果你希望未来成为正式的认证圣经辅导员，可以考虑继续申请 ACBC（Association of Certified Biblical Counselors）。</p>
+<p></p>
+<p>ACBC认证的三个阶段</p>
+<p></p>
+<p><tags><tag kind="orderedList">1. </tag></tags>Phase 1：学习</p>
+<p></p>
+<p>   基础课程、辅导观察和指定阅读。</p>
+<p><tags><tag kind="orderedList">2. </tag></tags>Phase 2：考试与评估</p>
+<p></p>
+<p>   神学考试和辅导考试。</p>
+<p><tags><tag kind="orderedList">3. </tag></tags>Phase 3：督导实践</p>
+<p></p>
+<p>   在 ACBC Fellow 督导下完成50次辅导。</p>
+<p></p>
+<p>INS 的课程结业证书可以满足 ACBC 第一阶段的基础课程训练要求，但不能代替观察、阅读、考试及督导实践。</p>
+<p></p>
+<p><element kind="link"><attribute identifier="URL">https://www.google.com/s2/favicons?domain=https://nouthetic.org\&amp;sz=32</attribute>image</element></p>
+<p></p>
+<p>Biblical Counseling+2</p>
+<p></p>
+<p></p>
+<p></p>
+<p>官方网站：</p>
+<p></p>
+<p><tags><tag kind="unorderedList">- </tag></tags><element kind="link"><attribute identifier="URL">https://nouthetic.org/?utm_source=chatgpt.com</attribute>INS – 圣经辅导课程</element></p>
+<p><tags><tag kind="unorderedList">- </tag></tags><element kind="link"><attribute identifier="URL">https://crm.biblicalcounseling.com/training/certification/?utm_source=chatgpt.com</attribute>ACBC – 认证流程</element></p>
+<p></p>
+<p><tags><tag kind="heading2">## </tag></tags>八、我建议采用的最终学习策略</p>
+<p></p>
+<p>如果是为了在中国大陆教会建立圣经辅导事工，我认为最好的方式不是只完成 Adams 的课程，而是分三个层次：</p>
+<p></p>
+<p><tags><tag kind="orderedList">1. </tag></tags>第一层：学习 Adams。 把圣经辅导的基本理论、神学和辅导技术学扎实。</p>
+<p><tags><tag kind="orderedList">2. </tag></tags>第二层：比较其他学者。 通过 Powlison、Tripp 等人的著作，理解不同的圣经辅导方法及其侧重点。</p>
+<p><tags><tag kind="orderedList">3. </tag></tags>第三层：建立教会实践制度。 建立辅导流程、保密制度、个案监督、风险识别和专业转介机制。</p>
+<p></p>
+<p>尤其需要注意，中国大陆教会的实际服事环境、可获得的专业资源和相关法律要求，需要在实施前另行核实，不能直接照搬美国机构的操作制度。</p>
+<p></p>
+<p>我的建议：先按这12个月完成系统学习，再考虑正式开展受监督的个案服事。</p>
+<p></p>
+<p>这样你得到的不只是一些辅导技巧，而是一套比较完整的圣经辅导神学、释经方法、实践能力和教会牧养框架。</p>
+</string>
+</sheet>
